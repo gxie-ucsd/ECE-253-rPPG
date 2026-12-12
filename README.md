@@ -12,7 +12,7 @@ uv sync
 
 ## Data
 
-Download the three v3 datasets from **[DATA LINK PLACEHOLDER]** and unzip them into `data/`:
+Download the three v3 datasets from **[[Google Drive](https://drive.google.com/drive/folders/1Ns29akU6PZK22DEFJMInuEL-xGnx2sCE?usp=drive_link)]** and unzip them into `data/`:
 
 ```
 data/
